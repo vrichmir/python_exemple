@@ -1,0 +1,5 @@
+#Pour créer un environnement virtuel
+py -m venv nom_env
+
+#Pour l'activer
+- Exécuter le fichier activate qui se trouve dans le dossier scripts du dossier du nom de l'environnement, 
